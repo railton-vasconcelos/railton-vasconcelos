@@ -36,17 +36,19 @@ Tenho vivência tanto na sustentação de **arquiteturas de dados de altíssima 
 
 ### Projetos em Destaque
 
-> *Alguns repositórios estão privados temporariamente para auditoria de segredos/dados e serão liberados gradualmente.*
+> *Repositórios de código aberto já estão disponíveis abaixo. Projetos de produção/institucionais permanecem privados, com **case studies de arquitetura** públicos e demo ao vivo sob solicitação.*
 
-| Projeto | Stack | Descrição | Status |
+| Projeto | Stack | Descrição | Acesso |
 | :--- | :--- | :--- | :--- |
-| **ATLAS Platform** | `Go (Fiber)` · `React` · `TS` · `PostgreSQL` · `Redis` · `OIDC` · `MCP` | Plataforma self-hosted de gerenciamento de infraestrutura, inventário Proxmox, IPAM, terminal SSH web auditado (`xterm.js`) e servidor MCP. | Privado *(próximo a abrir — Apache-2.0)* |
-| **ClusterLEX Data Platform** | `Python` · `Prefect 3` · `MinIO` · `PostgreSQL` · `pgvector` | Engenharia de dados jurídica com Arquitetura Medalhão (`ctl`/`ref`/`bronze`/`silver`/`gold`), isolamento `dev`/`prod` e validação estrita de camadas. | Organização privada |
-| **THEMIS** | `Python` · `TypeScript` · `Docker` | Gestão de projetos, equipamentos e emissão de termos de empréstimo/cautela com templates `.docx` e PDFs assinados (ATLab/UFC). | Privado *(institucional)* |
-| **Nimbus Platform** | `Django 5.1` · `HTMX` · `Tailwind` · `Docker` · `Caddy` | Gestão de transporte universitário: inscrições semanais, fila de espera automatizada e chamada de embarque. | Privado *(MIT)* |
-| **Nexo Billing** | `FastAPI` · `React` · `TS` · `SQLAlchemy` · `OCR` | Gestão de rateio, captura de faturas Enel Ceará, validação Pix local e cobranças automatizadas via Evolution API. | Privado |
-| **RU Web Cardápio** | `TypeScript` · `Satori` · `Cheerio` · `Docker` | Automação do cardápio semanal do RU UFC (Fortaleza) com scraping, geração de card PNG em alta resolução e disparo via Evolution API. | Privado *(MIT)* |
-| **ATLab Meet** | `LiveKit` · `Django` · `React` · `OIDC` | Plataforma de videoconferência do ATLab/UFC baseada no *La Suite Meet*, com patches de autenticação OIDC e painel de gravações/transcrição. | Organização privada |
+| **[Nimbus Platform](https://github.com/railton-vasconcelos/nimbus-platform)** | `Django 5.1` · `HTMX` · `Tailwind` · `Docker` · `Caddy` | Gestão de transporte universitário: inscrições semanais, fila de espera automatizada e chamada de embarque. | `Public` · MIT |
+| **[Nexo Billing](https://github.com/railton-vasconcelos/nexo-billing)** | `FastAPI` · `React` · `TS` · `SQLAlchemy` · `OCR` | Gestão de rateio, captura de faturas Enel Ceará, validação Pix local e cobranças automatizadas via Evolution API. | `Public` |
+| **[RU Web Cardápio](https://github.com/railton-vasconcelos/ru-web-cardapio)** | `TypeScript` · `Satori` · `Cheerio` · `Docker` | Automação do cardápio semanal do RU UFC (Fortaleza) com scraping, geração de card PNG em alta resolução e disparo via Evolution API. | `Public` · MIT |
+| **[Triunfo OS](https://github.com/railton-vasconcelos/triunfo-os)** | `PWA` · `PDF` · `Field Service` | PWA para emissão de Relatórios de Visita Técnica (OS) com assinatura na tela e geração de PDF A4. | `Public` |
+| **[Sync Clipboard](https://github.com/railton-vasconcelos/sync-clipboard)** | `Shell` · `Android` · `Linux` | Guia e scripts para sincronização de área de transferência entre Android e Linux (instaladores em GitHub Releases). | `Public` · MIT |
+| **ATLAS Platform** | `Go (Fiber)` · `React` · `TS` · `PostgreSQL` · `Redis` · `OIDC` · `MCP` | Plataforma self-hosted de gerenciamento de infraestrutura, inventário Proxmox, IPAM, terminal SSH web auditado (`xterm.js`) e servidor MCP. | Private · [Case Study](case-studies/atlas-platform.md) |
+| **THEMIS** | `Python` · `TypeScript` · `Docker` · `OIDC` | Gestão de projetos, equipamentos e emissão de termos de empréstimo/cautela com templates `.docx` e PDFs assinados (ATLab/UFC). | Private · [Case Study](case-studies/themis.md) |
+| **Kellynha Makeup 11** | `React` · `TypeScript` · `Capacitor` · `Firebase` | App Android comercial de pedidos, clientes, estoque e fluxo de caixa com atualizações OTA automatizadas via CI. | Private · [Case Study](case-studies/kellynha-makeup11.md) |
+| **ATLab Meet** | `LiveKit` · `Django` · `React` · `OIDC` | Plataforma de videoconferência do ATLab/UFC baseada no *La Suite Meet*, com patches de autenticação OIDC e painel de gravações/transcrição. | Org privada |
 
 ---
 
